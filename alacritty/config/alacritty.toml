@@ -1,0 +1,25 @@
+[terminal]
+[terminal.shell]
+args = ["--login"]
+program = "/bin/zsh"
+
+[window]
+opacity = 0.80
+blur = true
+
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/carbonfox.toml"
+]
+
+[font]
+normal = { family="CaskaydiaMono Nerd Font", style="regular"}
+size = 12.50
+builtin_box_drawing = true
+
+
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"

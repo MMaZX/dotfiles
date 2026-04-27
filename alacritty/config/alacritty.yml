@@ -1,0 +1,8 @@
+shell:
+  program: /bin/zsh
+  args:
+    - --login
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/{carbonfox}.toml"
+]
